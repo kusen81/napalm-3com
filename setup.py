@@ -4,7 +4,7 @@ import uuid
 
 from setuptools import setup, find_packages
 
-__author__ = 'David Barroso <dbarrosop@dravetech.com>'
+__author__ = 'Kusen81 <kusen81@gmail.com>'
 
 with open("requirements.txt", "r") as fs:
     reqs = [r for r in fs.read().splitlines() if (len(r) > 0 and not r.startswith("#"))]
@@ -13,9 +13,9 @@ setup(
     name="napalm-3com",
     version="0.1.0",
     packages=find_packages(),
-    author="David Barroso",
-    author_email="dbarrosop@dravetech.com",
-    description="Network Automation and Programmability Abstraction Layer with Multivendor support",
+    author="Kusen81",
+    author_email="kusen81@gmail.com",
+    description="3com driver for Napalm",
     classifiers=[
         'Topic :: Utilities',
          'Programming Language :: Python',
