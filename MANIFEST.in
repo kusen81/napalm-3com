@@ -1,0 +1,3 @@
+include requirements.txt
+include napalm_3com/templates/*.j2
+include napalm_3com/utils/textfsm_templates/*.tpl
